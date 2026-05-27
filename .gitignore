@@ -1,0 +1,7 @@
+.venv/
+suno_session/
+.suno_token.json
+liked_library_cache.json
+liked_wavs/
+__pycache__/
+*.pyc
